@@ -7,22 +7,15 @@ title: About
 
 <span class="eyebrow">M.Sc. Researcher · Applied Physics</span>
 
-# Your Name.
+# Erik Weber
 
 <div class="hero-subtitle">
-Department of Physics · University Name
+Department of Applied Physics · Nagoya University
 </div>
 
 <div class="hero-description">
 
-I am a graduate researcher in Applied Physics,
-interested in exploring physical phenomena through
-experimental investigation, mathematical modelling,
-and computational methods.
-
-My current academic interests lie at the intersection
-of physics, scientific computing, and interdisciplinary
-research.
+This will one day be a brief description.
 
 </div>
 
@@ -164,22 +157,22 @@ and scientific outcomes.
 
 <div class="skill-group">
 <strong>Programming</strong>
-<span>Python · MATLAB · C++</span>
+<span>Python · MATLAB · C</span>
 </div>
 
 <div class="skill-group">
 <strong>Scientific computing</strong>
-<span>NumPy · SciPy · Jupyter</span>
+<span>Jupyter · NumPy · SciPy · Pandas</span>
 </div>
 
 <div class="skill-group">
 <strong>Scientific tools</strong>
-<span>LaTeX · Git · Linux</span>
+<span>LaTeX · Git(lab)</span>
 </div>
 
 <div class="skill-group">
-<strong>Research methods</strong>
-<span>Data analysis · Numerical modelling · Experimental methods</span>
+<strong>Experimental Methods</strong>
+<span>µPhotoluminescence · Nanofabrication · Wirebonding</span>
 </div>
 
 </section>
@@ -197,7 +190,7 @@ to ongoing research projects.
 
 For academic enquiries and collaboration:
 
-**Email:** your.email@university.edu
+**Email:** weber.erik.x6@s.mail.nagoya-u.ac.jp
 
 <a class="cv-link" href="/assets/cv/academic-cv.pdf">
 Download academic CV ↓
