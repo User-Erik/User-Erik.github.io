@@ -21,13 +21,15 @@ This will one day be a brief description.
 
 <div class="contact-links">
 
-<a href="mailto:your.email@university.edu">Email ↗</a>
+<a href="mailto:weber.erik.x6@s.mail.nagoya-u.ac.jp">Email ↗</a>
 
-<a href="https://github.com/yourusername">GitHub ↗</a>
+<a href="https://www.linkedin.com/in/erik--weber/">LinkedIn ↗</a>
 
-<a href="https://www.linkedin.com/in/yourusername/">LinkedIn ↗</a>
+<a href="https://scholar.google.com/citations?hl=en&user=PNzxa6YAAAAJ">Google Scholar ↗</a>
 
-<a href="https://scholar.google.com/">Google Scholar ↗</a>
+<a href="https://orcid.org/0009-0006-3383-2622">ORCID ID ↗</a>
+
+<a href="https://github.com/User-Erik">GitHub ↗</a>
 
 <a href="/assets/cv/academic-cv.pdf">CV ↓</a>
 
@@ -43,15 +45,11 @@ This will one day be a brief description.
 </div>
 
 I am currently pursuing a Master's degree in Applied
-Physics at University Name.
+Physics at Nagoya University.
 
-My academic interests involve understanding physical
-systems using a combination of theoretical, experimental,
-and computational approaches.
+My academic interests involve (...)
 
-I enjoy working on scientific problems that require
-analytical reasoning, quantitative investigation,
-and interdisciplinary thinking.
+I enjoy working on scientific problems (...)
 
 </section>
 
@@ -66,10 +64,10 @@ My research interests include:
 
 <div class="tags">
 <span class="tag">Applied Physics</span>
-<span class="tag">Computational Physics</span>
-<span class="tag">Materials Science</span>
+<span class="tag">2D Materials</span>
+<span class="tag">Semiconductor Nanostructures</span>
 <span class="tag">Optics & Photonics</span>
-<span class="tag">Scientific Computing</span>
+<span class="tag">Quantum Computing</span>
 </div>
 
 </section>
@@ -82,21 +80,21 @@ My research interests include:
 </div>
 
 <div class="timeline-item">
-<div class="timeline-date">2025 — 2027</div>
+<div class="timeline-date">2026 — Today</div>
 <div>
-<div class="timeline-title">M.Sc. Applied Physics</div>
+<div class="timeline-title">M.Sc. Engineering Physics (G30)</div>
 <div class="timeline-description">
-University Name · Department of Physics
+Nagoya University · Department of Applied Physics
 </div>
 </div>
 </div>
 
 <div class="timeline-item">
-<div class="timeline-date">2022 — 2025</div>
+<div class="timeline-date">2022 — 2026</div>
 <div>
-<div class="timeline-title">B.Sc. Physics</div>
+<div class="timeline-title">B.Sc. Engineering Science</div>
 <div class="timeline-description">
-University Name
+Technical University of Munich
 </div>
 </div>
 </div>
@@ -131,17 +129,15 @@ scientific motivation behind the work.
 <div class="project">
 
 <div class="project-title">
-Computational Physics Project
+Bachelor's Thesis
 </div>
 
 <div class="project-meta">
-2024 · SCIENTIFIC COMPUTING
+2025 — 2026 · Quantum Dot Molecules
 </div>
 
 <p>
-Describe a computational or numerical project,
-including the methods, programming languages,
-and scientific outcomes.
+Short summary of Bachelors research
 </p>
 
 </div>
