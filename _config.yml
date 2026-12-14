@@ -1,0 +1,28 @@
+title: "Erik Weber"
+description: "Graduate researcher in Applied Physics."
+author: "Erik Weber"
+
+url: "https://your-github-username.github.io"
+baseurl: ""
+
+markdown: kramdown
+permalink: pretty
+
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+plugins: []
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
+  - node_modules
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
