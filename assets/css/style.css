@@ -42,7 +42,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 90px;
+  scroll-padding-top: 100px;
 }
 
 body {
@@ -88,14 +88,24 @@ a:hover {
 /* Header */
 
 .site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
   min-height: 76px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 24px;
 
+  background: var(--bg);
   border-bottom: 1px solid var(--border);
+
+  /* Slight transparency */
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
 }
+
 
 .brand {
   color: var(--text);
